@@ -58,7 +58,7 @@ def evaluate_refund(request: RefundRequest) -> RefundDecision:
 
     Decision order (per SOP):
     - If any of rules 1-3 fails: Reject.
-    - If rules 1-3 pass and amount is above 1500: Ask manager.
+    - If rules 1-3 pass and amount is above 500: Ask manager.
     - Otherwise: Approve.
     """
     errors = validate_request(request)
@@ -89,7 +89,7 @@ def evaluate_refund(request: RefundRequest) -> RefundDecision:
             reason="Food or drink has been opened; no refund allowed.",
         )
 
-    # Rule 4: refunds above 1500 need manager approval.
+    # Rule 4: refunds above 500 need manager approval.
     if request.amount > MANAGER_APPROVAL_LIMIT:
         return RefundDecision(
             decision="Ask manager",

@@ -1,0 +1,21 @@
+{
+  "name": "refund-sop-ink-chat",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.tsx",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.0"
+  }
+}
